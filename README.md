@@ -18,10 +18,14 @@ Los notebooks están disponibles en formato Jupyter, listos para abrir directame
 2. **[Generar texto con Tiyat](02_inferencia_tiyat.ipynb)**  
    Carga los pesos publicados, reconstruye la arquitectura y muestra cómo generar continuaciones en distintas lenguas.
 
+3. **[Convertir Tiyat a GGUF para Android](03_gguf_tiyat.ipynb)**  
+   Descarga los pesos publicados, los convierte a GGUF (arquitectura `gpt2` con tokenizador `tiyat`), genera variantes cuantizadas, verifica la estructura y el tokenizador, y publica los archivos aprobados en Hugging Face.
+
 También conservamos las fuentes Jupytext para facilitar la revisión de cambios:
 
 - [`01_entrenamiento_tiyat.py`](01_entrenamiento_tiyat.py)
 - [`02_inferencia_tiyat.py`](02_inferencia_tiyat.py)
+- [`03_gguf_tiyat.py`](03_gguf_tiyat.py)
 
 ## Arquitectura
 
@@ -70,6 +74,8 @@ El entrenamiento guarda checkpoints privados en Hugging Face para poder continua
 ├── 01_entrenamiento_tiyat.py      # Fuente Jupytext
 ├── 02_inferencia_tiyat.ipynb      # Notebook de inferencia
 ├── 02_inferencia_tiyat.py         # Fuente Jupytext
+├── 03_gguf_tiyat.ipynb            # Notebook de conversión a GGUF
+├── 03_gguf_tiyat.py               # Fuente Jupytext
 ├── assets/
 │   └── tiyat-logo.png             # Identidad gráfica de Tiyat
 └── README.md

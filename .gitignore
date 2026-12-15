@@ -1,0 +1,7 @@
+.work/
+tiyat_gguf_work/
+.venv/
+*.gguf
+*.npz
+*.safetensors
+__pycache__/
